@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lotto;Giovanni;;;
+FN:Giovanni Lotto
+ORG:Umana
+TITLE:Responsabile Area Logistica
+TEL;TYPE=CELL,VOICE:+39 337 1410651
+TEL;TYPE=WORK,VOICE:+39 041 2512270
+EMAIL;TYPE=INTERNET,WORK:giovanni.lotto@umana.it
+END:VCARD
